@@ -8,4 +8,6 @@ The Map consists of a Google Map with multiple layers. Primarily this consists o
 * Pedal Power suggestions 
 * Suggestions from community members
 
+The ACT footpaths data can in turn be devolved into several types of paths
+> Footpaths 
 
